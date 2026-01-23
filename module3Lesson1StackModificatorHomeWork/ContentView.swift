@@ -1,24 +1,31 @@
-//
-//  ContentView.swift
-//  module3Lesson1StackModificatorHomeWork
-//
-//  Created by Максим Минаков on 22.01.2026.
-//
-
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        VStack(alignment: .leading) {
+            ScrollView {
+                
+                VStack(alignment: .leading, spacing: 0) {
+                    
+                    TopNavigationHeader()
+                    TextSection(textSection: "Hi, Redoyan", sizeSection: 37)
+                    AllBuildingSection()
+                    Location(textTopLocation: "Top Location", textExplore: "explore")
+                    CityLocation()
+                    TextSection(textSection: "Explore Nearby Estates", sizeSection: 30)
+                    
+                    Card()
+                    Card()
+                    Card()
+                    Card()
+                    Card()
+                    Card()
+                }
+                .padding(.leading, 26)
+                .padding(.trailing)
+            }
+            Spacer()
         }
-        .padding()
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
     }
-}
-
-#Preview {
-    ContentView()
 }
