@@ -10,6 +10,25 @@ struct CityLocation: View {
                 .frame(maxWidth: .infinity, alignment: .leading)
             CitySection(imageCitySection: "city3", textCitySection: "Yogyakarta")
                 .frame(maxWidth: .infinity, alignment: .leading)
+            
+            CitySection(imageCitySection: "city1", textCitySection: "Bali")
+                .frame(maxWidth: .infinity, alignment: .leading)
+            CitySection(imageCitySection: "city2", textCitySection: "Jakarta")
+                .frame(maxWidth: .infinity, alignment: .leading)
+            CitySection(imageCitySection: "city3", textCitySection: "Yogyakarta")
+                .frame(maxWidth: .infinity, alignment: .leading)
+            CitySection(imageCitySection: "city1", textCitySection: "Bali")
+                .frame(maxWidth: .infinity, alignment: .leading)
+            CitySection(imageCitySection: "city2", textCitySection: "Jakarta")
+                .frame(maxWidth: .infinity, alignment: .leading)
+            CitySection(imageCitySection: "city3", textCitySection: "Yogyakarta")
+                .frame(maxWidth: .infinity, alignment: .leading)
+            CitySection(imageCitySection: "city1", textCitySection: "Bali")
+                .frame(maxWidth: .infinity, alignment: .leading)
+            CitySection(imageCitySection: "city2", textCitySection: "Jakarta")
+                .frame(maxWidth: .infinity, alignment: .leading)
+            CitySection(imageCitySection: "city3", textCitySection: "Yogyakarta")
+                .frame(maxWidth: .infinity, alignment: .leading)
         }
     }
 }

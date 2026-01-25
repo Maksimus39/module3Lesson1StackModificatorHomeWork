@@ -11,7 +11,11 @@ struct ContentView: View {
                     TextSection(textSection: "Hi, Redoyan", sizeSection: 37)
                     AllBuildingSection()
                     Location(textTopLocation: "Top Location", textExplore: "explore")
-                    CityLocation()
+                    
+                    ScrollView (.horizontal){
+                        CityLocation()
+                    }
+                    
                     TextSection(textSection: "Explore Nearby Estates", sizeSection: 30)
                     
                     Card()
