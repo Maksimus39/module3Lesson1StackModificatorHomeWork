@@ -19,7 +19,7 @@ struct CitySection: View {
     var textCitySection: String
     
     var body: some View {
-        ZStack {
+        ZStack (alignment: .leading){
             RoundedRectangle(cornerRadius: 50)
                 .stroke(.borderColorSet, lineWidth: 1)
                 .background(
